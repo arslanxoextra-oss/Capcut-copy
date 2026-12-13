@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer 9:16 Template Reel Frame inside 66dp safe zone (21..87) -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M37,25 L71,25 C74.31,25 77,27.69 77,31 L77,77 C77,80.31 74.31,83 71,83 L37,83 C33.69,83 31,80.31 31,77 L31,31 C31,27.69 33.69,25 37,25 Z" />
+    <!-- Inner dark screen cutout -->
+    <path
+        android:fillColor="#0B1316"
+        android:pathData="M39,30 L69,30 C70.66,30 72,31.34 72,33 L72,75 C72,76.66 70.66,78 69,78 L39,78 C37.34,78 36,76.66 36,75 L36,33 C36,31.34 37.34,30 39,30 Z" />
+    <!-- Play icon inside reel frame -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,44 L63,53 L48,62 Z" />
+    <!-- Inset PiP badge bottom-left overlapping frame -->
+    <path
+        android:fillColor="#A7F3D0"
+        android:pathData="M31,59 L45,59 C46.66,59 48,60.34 48,62 L48,79 C48,80.66 46.66,82 45,82 L31,82 C29.34,82 28,80.66 28,79 L28,62 C28,60.34 29.34,59 31,59 Z" />
+</vector>

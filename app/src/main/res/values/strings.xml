@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ReelForge</string>
+    <string name="mode_edit">Edit Mode</string>
+    <string name="mode_template">Template Mode</string>
+    <string name="export_mp4">Export MP4</string>
+    <string name="templates_library">Templates &amp; Projects</string>
+    <string name="new_from_template">New Video from Template</string>
+    <string name="upload_clip_placeholder">Tap to upload clip</string>
+    <string name="autosave_saved">Autosaved</string>
+</resources>

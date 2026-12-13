@@ -1,0 +1,6 @@
+{
+  "name": "ReelForge",
+  "description": "Reusable 9:16 vertical template video editor with slot uploads, phone mockups, Devanagari captions, and local MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
